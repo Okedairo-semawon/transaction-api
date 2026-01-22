@@ -1,0 +1,32 @@
+{
+  "name": "transaction-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/dotenv": "^6.1.1",
+    "@types/express": "^5.0.6",
+    "@types/mongoose": "^5.11.96",
+    "@types/node": "^25.0.3",
+    "@types/nodemon": "^1.19.6",
+    "dotenv": "^17.2.3",
+    "i": "^0.3.7",
+    "install": "^0.13.0",
+    "nodemon": "^3.1.11",
+    "npm": "^10.9.4",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^5.2.1",
+    "mongoose": "^8.21.0"
+  }
+}
